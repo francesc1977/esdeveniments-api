@@ -22,17 +22,17 @@
 </head>
 <body>
 <main>
-  <h1>API Pixel Retro</h1>
-  <p>API pública, gratuïta i de només lectura amb el catàleg d'una botiga fictícia de videojocs. Cada adreça retorna dades en JSON, pensades per ser llegides per programes.</p>
-  <p class="muted">Els títols, els desenvolupadors i els anys són reals; els preus, els estocs i les opinions són inventats amb finalitat docent.</p>
+  <h1>API Esdeveniments</h1>
+  <p>API pública, gratuïta i de només lectura amb el directori d'events d'una empresa que organitza esdeveniments. Cada adreça retorna dades en JSON, pensades per ser llegides per programes.</p>
+
 
   <h2>Adreces (endpoints)</h2>
   <table>
     <thead><tr><th>Adreça</th><th>Retorna</th></tr></thead>
     <tbody>
-      <tr><td><a href="api/empresa.json"><code>/api/botiga.json</code></a></td><td>Les dades de la botiga, amb l'adreça com a objecte niat.</td></tr>
-      <tr><td><a href="api/esdeveniments.json"><code>/api/jocs.json</code></a></td><td>El catàleg sencer: un objecte amb el <code>total</code> i la llista <code>jocs</code>.</td></tr>
-      <tr><td><a href="api/esdeveniments/evt-001.json"><code>/api/jocs/CODI.json</code></a></td><td>Un sol joc, identificat pel seu codi (de <code>JOC-001</code> a <code>JOC-012</code>).</td></tr>
+      <tr><td><a href="api/empresa.json"><code>/api/empresa.json</code></a></td><td>Les dades del directori, amb l'adreça com a objecte niat.</td></tr>
+      <tr><td><a href="api/esdeveniments.json"><code>/api/esdeveniment.json</code></a></td><td>El catàleg sencer: un objecte amb el <code>total</code> i la llista <code>d'esedeveniments</code>.</td></tr>
+      <tr><td><a href="api/esdeveniments/evt-001.json"><code>/api/esdevenments/CODI.json</code></a></td><td>Un sol esdeveniment, identificat pel seu codi (de <code>evt-001</code> a <code>JOC-012</code>).</td></tr>
     </tbody>
   </table>
   <p>Si el codi no existeix, el servidor respon amb un error 404 i no pas amb JSON.</p>

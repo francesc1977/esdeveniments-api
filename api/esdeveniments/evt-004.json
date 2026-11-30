@@ -1,0 +1,16 @@
+{
+    "codi": "EVT-004",
+    "dificultat": "iniciació",
+    "titol": "Automatització de Fluxos amb n8n",
+    "format": "En línia",
+    "tematica": [
+        "Automatització",
+        "APIs"
+    ],
+    "preu": 0,
+    "aforament": 150,
+    "data": "2026-12-20",
+    "ubicacio": "Twitch ITB",
+    "descripcio": "Creació de webhooks locals via ngrok i integració amb Telegram.",
+    "disponible": true
+}

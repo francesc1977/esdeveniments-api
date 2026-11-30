@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API Pixel Retro · Catàleg de videojocs</title>
+<style>
+  :root { --bg:#ffffff; --text:#1f2430; --muted:#5b6475; --accent:#1d4ed8; --card:#f3f4f6; --border:#d9dce3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14161c; --text:#e8eaf0; --muted:#9aa3b5; --accent:#8ab4ff; --card:#1e222b; --border:#343a47; }
+  }
+  body { margin:0; padding:2rem 1.25rem; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, sans-serif; }
+  main { max-width:46rem; margin:0 auto; }
+  h1 { margin-top:0; }
+  a { color:var(--accent); }
+  code, pre { font-family:ui-monospace, Menlo, Consolas, monospace; font-size:.9rem; }
+  pre { background:var(--card); border:1px solid var(--border); border-radius:.5rem; padding:1rem; overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; margin:1rem 0; }
+  th, td { text-align:left; padding:.5rem .6rem; border-bottom:1px solid var(--border); vertical-align:top; }
+  .muted { color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>API Pixel Retro</h1>
+  <p>API pública, gratuïta i de només lectura amb el catàleg d'una botiga fictícia de videojocs. Cada adreça retorna dades en JSON, pensades per ser llegides per programes.</p>
+  <p class="muted">Els títols, els desenvolupadors i els anys són reals; els preus, els estocs i les opinions són inventats amb finalitat docent.</p>
+
+  <h2>Adreces (endpoints)</h2>
+  <table>
+    <thead><tr><th>Adreça</th><th>Retorna</th></tr></thead>
+    <tbody>
+      <tr><td><a href="api/empresa.json"><code>/api/botiga.json</code></a></td><td>Les dades de la botiga, amb l'adreça com a objecte niat.</td></tr>
+      <tr><td><a href="api/esdeveniments.json"><code>/api/jocs.json</code></a></td><td>El catàleg sencer: un objecte amb el <code>total</code> i la llista <code>jocs</code>.</td></tr>
+      <tr><td><a href="api/esdeveniments/evt-001.json"><code>/api/jocs/CODI.json</code></a></td><td>Un sol joc, identificat pel seu codi (de <code>JOC-001</code> a <code>JOC-012</code>).</td></tr>
+    </tbody>
+  </table>
+  <p>Si el codi no existeix, el servidor respon amb un error 404 i no pas amb JSON.</p>
+
+  <h2>Estructura d'un esdeveniment</h2>
+  <pre>{
+    "codi": "EVT-001",
+    "dificultat": "iniciació",
+    "titol": "Autenticació OAuth amb Nuxt 4",
+    "format": "Híbrid",
+    "tematica": [
+        "Frameworks Front-End",
+        "Seguretat"
+    ],
+    "preu": 0,
+    "aforament": 50,
+    "data": "2026-11-15",
+    "ubicacio": "Barcelona Activa",
+    "descripcio": "Implementació de Nuxt Auth Utils & integració amb GitHub.",
+    "disponible": true
+}</pre>
+
+  <h2>Exemple de crida amb JavaScript</h2>
+  <pre>const resposta = await fetch(window.location.href + 'api/jocs.json');
+const dades = await resposta.json();
+console.log(dades.total, dades.esdeveniments[0].titol);</pre>
+  <p class="muted">L'API admet crides des de qualsevol pàgina web (CORS obert) i és només de lectura: només accepta peticions GET.</p>
+</main>
+</body>
+</html>

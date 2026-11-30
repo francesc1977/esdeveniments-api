@@ -1,0 +1,16 @@
+{
+    "codi": "EVT-002",
+    "dificultat": "avançat",
+    "requisit": "EVT-001",
+    "titol": "Desplegament Mòbil amb Quasar i Vue 3",
+    "format": "En línia",
+    "tematica": [
+        "Aplicacions Híbrides"
+    ],
+    "preu": 15.5,
+    "aforament": 100,
+    "data": "2026-12-02",
+    "ubicacio": "Zoom",
+    "descripcio": "Evolució d'una app web a mòbil utilitzant Capacitor.",
+    "disponible": false
+}

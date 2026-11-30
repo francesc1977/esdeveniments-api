@@ -1,0 +1,16 @@
+{
+    "codi": "EVT-005",
+    "dificultat": "mitjà",
+    "titol": "Arquitectura CSS Avançada: CSS Grid",
+    "format": "Híbrid",
+    "tematica": [
+        "Maquetació Web",
+        "CSS3"
+    ],
+    "preu": 10.0,
+    "aforament": 30,
+    "data": "2027-01-10",
+    "ubicacio": "Aules Tecnològiques BCN",
+    "descripcio": "Dominar layouts bidimensionals amb fraccions (fr) prescindint de frameworks.",
+    "disponible": true
+}

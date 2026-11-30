@@ -1,0 +1,16 @@
+{
+    "codi": "EVT-007",
+    "dificultat": "iniciació",
+    "titol": "Maquetació Semàntica HTML5",
+    "format": "Presencial",
+    "tematica": [
+        "Bones Pràctiques",
+        "Accessibilitat"
+    ],
+    "preu": 5.0,
+    "aforament": 40,
+    "data": "2027-02-05",
+    "ubicacio": "Tech Hub BCN",
+    "descripcio": "Ús correcte de nav, article i formularis per a lectors de pantalla.",
+    "disponible": false
+}

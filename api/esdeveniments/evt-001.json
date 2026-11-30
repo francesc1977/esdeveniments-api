@@ -1,0 +1,16 @@
+{
+    "codi": "EVT-001",
+    "dificultat": "iniciació",
+    "titol": "Autenticació OAuth amb Nuxt 4",
+    "format": "Híbrid",
+    "tematica": [
+        "Frameworks Front-End",
+        "Seguretat"
+    ],
+    "preu": 0,
+    "aforament": 50,
+    "data": "2026-11-15",
+    "ubicacio": "Barcelona Activa",
+    "descripcio": "Implementació de Nuxt Auth Utils & integració amb GitHub.",
+    "disponible": true
+}

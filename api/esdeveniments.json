@@ -1,0 +1,111 @@
+{
+  "total": 8,
+  "esdeveniments": [
+    {
+      "codi": "EVT-001",
+      "dificultat": "iniciació",
+      "titol": "Autenticació OAuth amb Nuxt 4",
+      "format": "Híbrid",
+      "tematica": ["Frameworks Front-End", "Seguretat"],
+      "preu": 0,
+      "aforament": 50,
+      "data": "2026-11-15",
+      "ubicacio": "Barcelona Activa",
+      "descripcio": "Implementació de Nuxt Auth Utils & integració amb GitHub.",
+      "disponible": true
+    },
+    {
+      "codi": "EVT-002",
+      "dificultat": "avançat",
+      "requisit": "EVT-001",
+      "titol": "Desplegament Mòbil amb Quasar i Vue 3",
+      "format": "En línia",
+      "tematica": ["Aplicacions Híbrides"],
+      "preu": 15.5,
+      "aforament": 100,
+      "data": "2026-12-02",
+      "ubicacio": "Zoom",
+      "descripcio": "Evolució d'una app web a mòbil utilitzant Capacitor.",
+      "disponible": false
+    },
+    {
+      "codi": "EVT-003",
+      "dificultat": "mitjà",
+      "titol": "Gestió de l'Estat Global amb Pinia",
+      "format": "Presencial",
+      "tematica": ["Arquitectura Front-End", "Vue 3"],
+      "preu": 12.0,
+      "aforament": 25,
+      "data": "2026-12-15",
+      "ubicacio": "Cibernàrium",
+      "descripcio": "Substitució de Vuex per Pinia en aplicacions reactives i escalables.",
+      "disponible": true
+    },
+    {
+      "codi": "EVT-004",
+      "dificultat": "iniciació",
+      "titol": "Automatització de Fluxos amb n8n",
+      "format": "En línia",
+      "tematica": ["Automatització", "APIs"],
+      "preu": 0,
+      "aforament": 150,
+      "data": "2026-12-20",
+      "ubicacio": "Twitch ITB",
+      "descripcio": "Creació de webhooks locals via ngrok i integració amb Telegram.",
+      "disponible": true
+    },
+    {
+      "codi": "EVT-005",
+      "dificultat": "mitjà",
+      "titol": "Arquitectura CSS Avançada: CSS Grid",
+      "format": "Híbrid",
+      "tematica": ["Maquetació Web", "CSS3"],
+      "preu": 10.0,
+      "aforament": 30,
+      "data": "2027-01-10",
+      "ubicacio": "Aules Tecnològiques BCN",
+      "descripcio": "Dominar layouts bidimensionals amb fraccions (fr) prescindint de frameworks.",
+      "disponible": true
+    },
+    {
+      "codi": "EVT-006",
+      "dificultat": "avançat",
+      "requisit": "EVT-003",
+      "titol": "Rendiment SPA: Vue Router i JWT",
+      "format": "En línia",
+      "tematica": ["Seguretat", "Vue 3"],
+      "preu": 20.0,
+      "aforament": 80,
+      "data": "2027-01-25",
+      "ubicacio": "Google Meet",
+      "descripcio": "Protecció de rutes al client i intercepció de JSON Web Tokens.",
+      "disponible": true
+    },
+    {
+      "codi": "EVT-007",
+      "dificultat": "iniciació",
+      "titol": "Maquetació Semàntica HTML5",
+      "format": "Presencial",
+      "tematica": ["Bones Pràctiques", "Accessibilitat"],
+      "preu": 5.0,
+      "aforament": 40,
+      "data": "2027-02-05",
+      "ubicacio": "Tech Hub BCN",
+      "descripcio": "Ús correcte de nav, article i formularis per a lectors de pantalla.",
+      "disponible": false
+    },
+    {
+      "codi": "EVT-008",
+      "dificultat": "avançat",
+      "titol": "Fullstack amb Node, Express i EJS",
+      "format": "Híbrid",
+      "tematica": ["Backend", "Renderització Servidor"],
+      "preu": 25.0,
+      "aforament": 20,
+      "data": "2027-02-15",
+      "ubicacio": "Barcelona Activa",
+      "descripcio": "Operacions CRUD i overrides de mètodes PUT/DELETE en arquitectura MVC.",
+      "disponible": true
+    }
+  ]
+}

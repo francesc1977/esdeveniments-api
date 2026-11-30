@@ -1,0 +1,16 @@
+{
+    "codi": "EVT-003",
+    "dificultat": "mitjà",
+    "titol": "Gestió de l'Estat Global amb Pinia",
+    "format": "Presencial",
+    "tematica": [
+        "Arquitectura Front-End",
+        "Vue 3"
+    ],
+    "preu": 12.0,
+    "aforament": 25,
+    "data": "2026-12-15",
+    "ubicacio": "Cibernàrium",
+    "descripcio": "Substitució de Vuex per Pinia en aplicacions reactives i escalables.",
+    "disponible": true
+}

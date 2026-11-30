@@ -1,0 +1,16 @@
+{
+    "codi": "EVT-008",
+    "dificultat": "avançat",
+    "titol": "Fullstack amb Node, Express i EJS",
+    "format": "Híbrid",
+    "tematica": [
+        "Backend",
+        "Renderització Servidor"
+    ],
+    "preu": 25.0,
+    "aforament": 20,
+    "data": "2027-02-15",
+    "ubicacio": "Barcelona Activa",
+    "descripcio": "Operacions CRUD i overrides de mètodes PUT/DELETE en arquitectura MVC.",
+    "disponible": true
+}

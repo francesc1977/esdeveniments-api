@@ -1,0 +1,17 @@
+{
+    "codi": "EVT-006",
+    "dificultat": "avançat",
+    "requisit": "EVT-003",
+    "titol": "Rendiment SPA: Vue Router i JWT",
+    "format": "En línia",
+    "tematica": [
+        "Seguretat",
+        "Vue 3"
+    ],
+    "preu": 20.0,
+    "aforament": 80,
+    "data": "2027-01-25",
+    "ubicacio": "Google Meet",
+    "descripcio": "Protecció de rutes al client i intercepció de JSON Web Tokens.",
+    "disponible": true
+}
